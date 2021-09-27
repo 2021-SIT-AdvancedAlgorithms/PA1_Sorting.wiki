@@ -10,7 +10,7 @@ Or shortly, a distributed version control system. You can use it to deposit your
 `Github` is a internet hosting service of `git` with many other features of its own. You can use `github` for sharing your own code, searching other's code and even collaborate with them. As time past, Github became the most popular `git` hosting services among many others.
 
 ### Quick start
-A easy step to start with other's code uploaded at `github` is `cloning` them. In your shell, `mkdir` suitable for a fresh start. Then `cd` to that repository and type `git clone https://github.com/[User-or-Organization-name]/[Repository-name]`. In a blink of your eye, codes will be ready to cook.
+A easy step to start with other's code uploaded at `github` is `cloning` them. In your shell, `mkdir` suitable for a fresh start. Then `cd` to that repository and run `git clone https://github.com/[User-or-Organization-name]/[Repository-name]`. In a blink of your eye, codes will be ready to cook.
 
 ### Discover new features
 There are many useful and well documented features for `git` & `github`. Discover new features and share with your classmates.
