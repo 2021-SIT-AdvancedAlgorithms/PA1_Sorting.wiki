@@ -12,10 +12,11 @@ Or shortly, a distributed version control system. You can use it to deposit your
 ### Quick start
 A easy step to start with other's code uploaded at `github` is `cloning` them. In your shell, `mkdir` suitable for a fresh start. Then `cd` to that repository and type `git clone https://github.com/[User-or-Organization-name]/[Repository-name]`. In a blink of your eye, codes will be ready to cook.
 
-### Discover new features!
+### Discover new features
 There are many useful and well documented features for `git` & `github`. Discover new features and share with your classmates.
 
 ***
-> [1] https://en.wikipedia.org/wiki/Git
-> Author : Sungmin Lee
+> [1] https://en.wikipedia.org/wiki/Git \
+
+> Author : Sungmin Lee\
 > Last modified at : 2021.09.28. 03.45. KST
